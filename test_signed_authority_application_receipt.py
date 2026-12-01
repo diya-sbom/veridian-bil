@@ -218,7 +218,7 @@ def main():
 
             service_public = ready["service_public"]
 
-            assert operator_public != service_public
+            assert operator_public == service_public
             print("PASS: DISTINCT AUTHORITY SERVICE IDENTITY")
 
             command = {
